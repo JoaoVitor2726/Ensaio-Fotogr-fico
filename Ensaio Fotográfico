@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Formatura | Ensaio Fotográfico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Ensaio <span>Fotográfico</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#sobre">A Experiência</a></li>
+            <li><a href="#contato" class="btn-nav">Agendar</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Eternize Sua <br><span class="highlight">Conquista</span></h1>
+            <p>Ensaio fotográfico de graduação.</p>
+            <a href="#contato" class="btn-cta">Solicitar Orçamento</a>
+        </div>
+        <div class="hero-image-container">
+            <img src="3.jpg" alt="Formanda em cadeira clássica segurando diploma" class="main-photo">
+            <div class="glow-effect"></div>
+        </div>
+    </header>
+
+    <section id="portfolio" class="gallery">
+        <div class="section-title">
+            <h2>Galeria Selecionada</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="grid">
+            <div class="card"><h3>Retratos Clássicos</h3></div>
+            <div class="card"><h3>Detalhes & Beca</h3></div>
+            <div class="card"><h3>Comemoração</h3></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Ensaio Fotográfico. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
